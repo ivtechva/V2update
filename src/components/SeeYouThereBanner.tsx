@@ -1,4 +1,3 @@
-import { Images } from 'lucide-react';
 import { PRENUP_GALLERY, WEDDING_DETAILS } from '../data/weddingData';
 
 interface SeeYouThereBannerProps {
@@ -6,19 +5,19 @@ interface SeeYouThereBannerProps {
 }
 
 export default function SeeYouThereBanner({ onOpenGallery }: SeeYouThereBannerProps) {
-  const bannerPhoto = PRENUP_GALLERY[4];
+  const bannerPhoto = PRENUP_GALLERY[5];
 
   return (
     <section className="py-16 px-4 bg-section-sage">
       <div className="max-w-5xl mx-auto">
         <div
-          onClick={() => onOpenGallery(4)}
+          onClick={() => onOpenGallery(5)}
           role="button"
           tabIndex={0}
           onKeyDown={(e) => {
             if (e.key === 'Enter' || e.key === ' ') {
               e.preventDefault();
-              onOpenGallery(4);
+              onOpenGallery(5);
             }
           }}
           className="group relative rounded-2xl overflow-hidden shadow-[var(--shadow-elevated)] border border-sage-light cursor-pointer"
@@ -40,15 +39,9 @@ export default function SeeYouThereBanner({ onOpenGallery }: SeeYouThereBannerPr
               <h2 className="font-script text-5xl sm:text-6xl md:text-7xl text-warm-white drop-shadow-md mb-3">
                 See you there!
               </h2>
-              <p className="text-warm-white/90 font-serif text-base sm:text-lg leading-relaxed mb-5 max-w-sm">
+              <p className="text-warm-white/90 font-serif text-base sm:text-lg leading-relaxed max-w-sm">
                 We cannot wait to share this magical garden celebration with everyone we love.
               </p>
-              <div>
-                <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-warm-white/90 text-foreground text-xs font-sans font-medium tracking-wide shadow-md group-hover:bg-warm-white transition-colors">
-                  <Images className="w-3.5 h-3.5 text-primary" />
-                  <span>View Prenup Photos ({PRENUP_GALLERY.length})</span>
-                </span>
-              </div>
             </div>
           </div>
         </div>

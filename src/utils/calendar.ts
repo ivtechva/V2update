@@ -7,7 +7,7 @@ export function generateGoogleCalendarUrl(): string {
     "We are delighted to celebrate our wedding day with you!\n\n" +
     "• Ceremony: 1:30 PM (Kindly arrive by 1:00 PM) at The Transfiguration of Christ Parish, Antipolo City\n" +
     "• Reception: Flor's Garden, Sitio Tanza 2, Brgy. San Jose, Antipolo City\n" +
-    "• Attire Guide: Semi-Formal Attire in shades of sage green (Sage Green, Eucalyptus, Soft Mint, Olive Moss)";
+    "• Attire Guide: Formal / Semi-Formal Attire in solid shades of sage green (Sage Green, Eucalyptus, Soft Mint, Olive Moss; no floral prints)";
 
   const params = new URLSearchParams({
     action: "TEMPLATE",
@@ -34,7 +34,7 @@ export function downloadIcsFile(): void {
     "DTSTART:20270206T053000Z",
     "DTEND:20270206T123000Z",
     "SUMMARY:Ian & Joradyl's Wedding",
-    "DESCRIPTION:Ceremony at The Transfiguration of Christ Parish (1:30 PM), followed by reception at Flor's Garden Antipolo. Semi-Formal attire in shades of sage green.",
+    "DESCRIPTION:Ceremony at The Transfiguration of Christ Parish (1:30 PM), followed by reception at Flor's Garden Antipolo. Formal / Semi-Formal attire in solid shades of sage green.",
     "LOCATION:The Transfiguration of Christ Parish, M.L. Quezon Street Extension, Brgy. San Roque, Antipolo City, Philippines",
     "STATUS:CONFIRMED",
     "SEQUENCE:0",

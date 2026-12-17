@@ -5,6 +5,13 @@ import { WEDDING_DETAILS } from '../data/weddingData';
 export default function Footer() {
   return (
     <footer className="py-16 px-4 bg-primary text-primary-foreground relative overflow-hidden">
+      <img
+        src="/images/prenup-forest.jpg"
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+        className="pointer-events-none select-none absolute inset-0 w-full h-full object-cover object-[58%_35%] opacity-15 mix-blend-luminosity"
+      />
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,white_1px,transparent_1px)] bg-[length:30px_30px]" />
       </div>

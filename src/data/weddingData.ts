@@ -19,8 +19,30 @@ export const WEDDING_DETAILS = {
     targetIso: "2027-02-06T13:30:00+08:00"
   },
   attire: {
-    title: "Semi-Formal Attire (Intended for Guests)",
-    description: "We kindly request our beloved guests to dress in Semi-Formal attire in our wedding shades of sage green to celebrate this momentous milestone with us.",
+    title: "Formal / Semi-Formal Attire",
+    description: "We kindly request our beloved guests and families to dress in Formal / Semi-Formal attire in solid shades of sage green (no floral prints), and our Godparents (Ninongs & Ninangs) in Formal / Elegant attire.",
+    groups: [
+      {
+        heading: "Godparents",
+        sub: "Ninongs & Ninangs",
+        style: "Formal / Elegant Attire",
+        note: "Classic black suit with white collared shirt & dark tie for Ninongs; formal sage green gown for Ninangs.",
+        photos: [
+          { src: "/images/attire/ninong.png", alt: "Ninong formal classic black suit attire" },
+          { src: "/images/attire/ninang.png", alt: "Ninang formal sage green lace gown attire" }
+        ]
+      },
+      {
+        heading: "Guests & Families",
+        sub: "Intended for Guests",
+        style: "Formal / Semi-Formal Attire",
+        note: "Shades of Sage Green • Solid colors only • No floral prints.",
+        photos: [
+          { src: "/images/attire/guest-lady.png", alt: "Guest ladies sage green cocktail dress attire" },
+          { src: "/images/attire/guest-gentleman.png", alt: "Guest gentlemen sage green dress shirt and slacks attire" }
+        ]
+      }
+    ],
     palette: [
       { name: "Sage Green", hex: "#84A98C", bgClass: "bg-[#84A98C]" },
       { name: "Eucalyptus", hex: "#5F856B", bgClass: "bg-[#5F856B]" },
@@ -28,18 +50,18 @@ export const WEDDING_DETAILS = {
       { name: "Olive Moss", hex: "#4A6B53", bgClass: "bg-[#4A6B53]" }
     ],
     gentlemen: [
-      { strong: "Long-sleeved button-down dress shirts", text: "or collared shirts with slacks / dress trousers" },
-      { strong: "Tailored blazer or suit jacket", text: "(tie is optional)" },
-      { strong: "", text: "Leather dress shoes, smart loafers, or dress shoes" }
+      { strong: "Godparents (Ninongs):", text: "Classic black suit with white collared shirt, dark tie, and leather dress shoes." },
+      { strong: "Guests:", text: "Long-sleeved button-down dress shirts or collared shirts in shades of sage green with slacks / dress trousers (tailored blazer or suit jacket optional)." },
+      { strong: "Footwear:", text: "Leather dress shoes or smart loafers." }
     ],
     ladies: [
-      { strong: "Cocktail dresses, midi dresses, or semi-formal gowns", text: "in solid sage green tones (no floral dresses)" },
-      { strong: "Dressy pantsuits, chic jumpsuits,", text: "or coordinated separates" },
-      { strong: "", text: "Comfortable heels, wedges, or dressy flats suitable for garden grounds" }
+      { strong: "Formal gowns, cocktail dresses, or midi dresses", text: "in solid sage green tones (no floral prints)." },
+      { strong: "Dressy pantsuits, chic jumpsuits,", text: "or coordinated separates in solid sage green." },
+      { strong: "Comfortable block heels, wedges, or dressy flats", text: "suitable for garden grounds." }
     ],
     reminders: [
       { label: "No Barong Tagalog:", text: "Gentlemen are kindly asked to wear a suit, blazer, or long-sleeved dress shirt instead." },
-      { label: "No Slippers / Flip-flops:", text: "Slippers, flip-flops, or casual slides are strictly not permitted." },
+      { label: "No Sneakers / Slippers:", text: "Sneakers, rubber shoes, slippers, flip-flops, or casual slides are strictly not permitted." },
       { label: "No Sleepwear / Loungewear:", text: "Please avoid pajamas, sleepwear, or casual lounge clothes." },
       { label: "No Shorts or T-shirts:", text: "Kindly refrain from wearing casual denim, shorts, or graphic shirts." },
       { label: "No Floral Dresses:", text: "Please strictly avoid wearing floral dresses or floral prints; solid sage green tones are preferred." },
@@ -125,21 +147,39 @@ export const VENUES: VenueDetail[] = [
 ];
 
 export const ENTOURAGE_SECTIONS: Record<string, string[]> = {
+  "Parents of the Groom": [
+    "Ivy V. Aven (Proxy for Father)",
+    "Ira G. Valenzuela (Proxy for Mother)"
+  ],
+  "Parents of the Bride": [
+    "Herbert R. Candia",
+    "Evangeline L. Candia"
+  ],
   "Principal Sponsors": [
-    "Roque L. Maravillas & Maria Alma A. Maravillas",
-    "Rommel L. Cruz & Norena P. Cruz"
+    "Ms. Carmen M. Valenzuela",
+    "Mr. Roque L. Maravillas & Mrs. Maria Alma A. Maravillas",
+    "Mr. Jimbo C. Gervacio",
+    "Mr. Rommel L. Cruz & Mrs. Norena P. Cruz",
+    "Ms. Flordeliza M. Misa",
+    "Mr. Antonio Reyes",
+    "Ms. Mia Sheilla M. Enriquez",
+    "Mrs. Jonna Dean Aliño-Cubelo",
+    "Mr. Ramil J. Raqueño",
+    "Ms. Alicia B. Salvador",
+    "Mr. Arnaldo F. Cavite Jr.",
+    "Mr. Michael C. Lopez"
   ],
   "Candle Sponsors": [
-    "Mr. & Mrs. Mendoza",
-    "Mr. & Mrs. Torres"
+    "Mr. Roque L. Maravillas",
+    "Mrs. Maria Alma A. Maravillas"
   ],
   "Cord Sponsors": [
-    "Mr. & Mrs. Bautista",
-    "Mr. & Mrs. Rivera"
+    "Mr. Rommel L. Cruz",
+    "Mrs. Norena P. Cruz"
   ],
   "Veil Sponsors": [
-    "Mr. & Mrs. Aquino",
-    "Mr. & Mrs. Fernandez"
+    "Mr. Antonio Reyes",
+    "Ms. Carmen M. Valenzuela"
   ],
   "Groomsmen": [
     "Best Man: Rajae Dwight M. Del Rosario",
@@ -159,14 +199,14 @@ export const ENTOURAGE_SECTIONS: Record<string, string[]> = {
   ],
   "Flower Girl": ["Friane Paula C. Mendoza"],
   "Ring Bearer": ["Finch Raven C. Suela"],
-  "Aras Bearer": ["Reign Francia C. Suela & Moth Ezykiel C. Malahay"],
+  "Aras / Coin Bearer": ["Reign Francia C. Suela & Moth Ezykiel C. Malahay"],
   "Bible Bearer": ["Ivan V. Avena"]
 };
 
 export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "What is the dress code for the wedding?",
-    answer: "The dress code is Semi-Formal attire (intended for guests) in our wedding shades of sage green (Sage Green, Eucalyptus, Soft Mint, Olive Moss). Gentlemen are requested to wear long-sleeved dress shirts or collared shirts with trousers/slacks (blazers optional; please note: no Barong Tagalog). Ladies are invited to wear cocktail dresses, midi dresses, dressy pantsuits, or coordinated separates in solid sage green tones. Please strictly avoid wearing floral dresses, slippers / flip-flops, sleepwear / loungewear, shorts, casual denim, or all-white/ivory dresses."
+    answer: "The dress code for Guests & Families is Formal / Semi-Formal attire in solid shades of sage green (Sage Green, Eucalyptus, Soft Mint, Olive Moss — no floral prints), while Godparents (Ninongs & Ninangs) are invited to wear Formal / Elegant attire (classic black suit with white collared shirt and dark tie for Ninongs; formal sage green gowns for Ninangs). Guest gentlemen may wear long-sleeved dress shirts or collared shirts in sage green with slacks (blazers optional; please note: no Barong Tagalog), and ladies may wear formal gowns, cocktail dresses, midi dresses, dressy pantsuits, or coordinated separates in solid sage green tones. Please strictly avoid wearing floral dresses, sneakers / rubber shoes, slippers / flip-flops, sleepwear / loungewear, shorts, casual denim, or all-white/ivory dresses."
   },
   {
     question: "Is there parking available at the venue?",
@@ -201,28 +241,33 @@ export const RSVP_FORM_URL = "https://forms.gle/6Vvj7myD5iPvQAZy5";
 
 export const PRENUP_GALLERY = [
   {
-    src: "/assets/aistudio/4_fd309cc0.jpg",
-    alt: "Ian and Joradyl golden hour portrait in forest light",
+    src: "/images/prenup-forest.jpg",
+    alt: "Ian and Joradyl golden hour portrait in deep forest light",
     caption: "Golden Hour Embrace"
   },
   {
-    src: "/assets/aistudio/Whole_body_pic_side_2_8394e793.jpg",
-    alt: "Ian and Joradyl full-length portrait with clear umbrella in meadow",
-    caption: "A Walk Through the Meadow"
+    src: "/images/prenup-umbrella-gaze.jpg",
+    alt: "Ian and Joradyl gazing together beneath a clear umbrella",
+    caption: "Eyes Only For You"
   },
   {
-    src: "/assets/aistudio/Invitations_458847b9.jpg",
-    alt: "Ian and Joradyl beneath a sprawling tree canopy",
+    src: "/images/prenup-tree.jpg",
+    alt: "Ian and Joradyl beneath the giant spreading acacia tree",
     caption: "Under the Old Acacia Tree"
   },
   {
-    src: "/assets/aistudio/JECO0548_865debb6.JPG",
+    src: "/images/prenup-trail.jpg",
+    alt: "Ian and Joradyl standing along a lush sunlit garden trail",
+    caption: "In the Quiet Forest"
+  },
+  {
+    src: "/images/prenup-umbrella-smile.jpg",
     alt: "Ian and Joradyl smiling together under a clear umbrella",
     caption: "Together Forever"
   },
   {
-    src: "/assets/aistudio/924044865_1177734875192349_2094538553221058633_n_52ca4c8e.jpg",
-    alt: "Ian and Joradyl standing along a sunlit garden path",
+    src: "/images/prenup-meadow.jpg",
+    alt: "Ian and Joradyl standing along a sunlit meadow path",
     caption: "Counting Down to Forever"
   }
 ];

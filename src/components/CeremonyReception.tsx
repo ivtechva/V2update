@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { MapPin, ChevronLeft, ChevronRight, ZoomIn, X } from 'lucide-react';
+import SectionPhotoBackdrop from './SectionPhotoBackdrop';
 import { VENUES, FLORS_GARDEN_GALLERY } from '../data/weddingData';
 
 interface LightboxState {
@@ -56,13 +57,19 @@ export default function CeremonyReception() {
   const currentLightboxItem = lightbox ? lightbox.images[lightbox.index] : null;
 
   return (
-    <section className="py-20 px-4 bg-section-sage" id="venues">
-      <div className="max-w-6xl mx-auto">
+    <section className="relative overflow-hidden py-20 px-4 bg-[#14231a]" id="venues">
+      <SectionPhotoBackdrop
+        src="/images/prenup-forest.jpg"
+        variant="forest-dark"
+        objectPosition="object-[58%_28%]"
+        imageOpacityClass="opacity-75"
+      />
+      <div className="relative z-10 max-w-6xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="font-script text-5xl md:text-6xl text-primary mb-4">
+          <h2 className="font-script text-5xl md:text-6xl text-warm-white mb-4 drop-shadow-md">
             Ceremony & Reception
           </h2>
-          <p className="text-muted-foreground font-serif text-lg max-w-2xl mx-auto">
+          <p className="text-warm-white/90 font-serif text-lg max-w-2xl mx-auto drop-shadow-sm">
             Join us as we celebrate our love in these beautiful venues
           </p>
         </div>

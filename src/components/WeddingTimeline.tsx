@@ -1,4 +1,5 @@
 import BotanicalDivider from './BotanicalDivider';
+import SectionPhotoBackdrop from './SectionPhotoBackdrop';
 import { TIMELINE_EVENTS, PRENUP_GALLERY } from '../data/weddingData';
 
 interface WeddingTimelineProps {
@@ -10,10 +11,16 @@ export default function WeddingTimeline({ onOpenPhoto }: WeddingTimelineProps) {
   const secondPolaroid = PRENUP_GALLERY[1];
 
   return (
-    <section id="timeline" className="py-20 px-4 bg-section-sage">
-      <div className="max-w-5xl mx-auto">
+    <section id="timeline" className="relative overflow-hidden py-20 px-4 bg-section-sage">
+      <SectionPhotoBackdrop
+        src="/images/prenup-tree.jpg"
+        variant="sage"
+        objectPosition="object-[50%_50%]"
+        imageOpacityClass="opacity-65"
+      />
+      <div className="relative z-10 max-w-5xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="font-script text-5xl md:text-6xl text-primary mb-4">
+          <h2 className="font-script text-5xl md:text-6xl text-primary mb-4 drop-shadow-[0_1px_10px_rgba(255,255,255,0.95)]">
             Wedding Timeline
           </h2>
           <BotanicalDivider className="w-40 mx-auto opacity-70" />
@@ -33,7 +40,7 @@ export default function WeddingTimeline({ onOpenPhoto }: WeddingTimelineProps) {
                   <img
                     src={firstPolaroid.src}
                     alt={firstPolaroid.alt}
-                    className="w-full h-full object-cover object-[68%_78%] group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover object-[60%_28%] group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
                 <p className="mt-2 text-center font-script text-lg text-primary/90">
@@ -51,7 +58,7 @@ export default function WeddingTimeline({ onOpenPhoto }: WeddingTimelineProps) {
                   <img
                     src={secondPolaroid.src}
                     alt={secondPolaroid.alt}
-                    className="w-full h-full object-cover object-[50%_22%] group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
                 <p className="mt-2 text-center font-script text-lg text-primary/90">

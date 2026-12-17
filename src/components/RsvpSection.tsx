@@ -1,16 +1,23 @@
 import { QRCodeSVG } from 'qrcode.react';
 import BotanicalDivider from './BotanicalDivider';
+import SectionPhotoBackdrop from './SectionPhotoBackdrop';
 import { RSVP_FORM_URL } from '../data/weddingData';
 
 export default function RsvpSection() {
   return (
-    <section className="py-20 px-4 bg-section-cream" id="rsvp">
-      <div className="max-w-3xl mx-auto text-center">
-        <h2 className="font-script text-5xl md:text-6xl text-primary mb-4">
+    <section className="relative overflow-hidden py-20 px-4 bg-section-cream" id="rsvp">
+      <SectionPhotoBackdrop
+        src="/images/prenup-trail.jpg"
+        variant="cream"
+        objectPosition="object-[48%_35%]"
+        imageOpacityClass="opacity-65"
+      />
+      <div className="relative z-10 max-w-3xl mx-auto text-center">
+        <h2 className="font-script text-5xl md:text-6xl text-primary mb-4 drop-shadow-[0_1px_10px_rgba(255,255,255,0.95)]">
           RSVP
         </h2>
-        <BotanicalDivider className="w-40 mx-auto mb-8 opacity-70" />
-        <p className="text-muted-foreground font-serif text-lg mb-10">
+        <BotanicalDivider className="w-40 mx-auto mb-8 opacity-80" />
+        <p className="text-foreground/85 font-serif text-lg mb-10 drop-shadow-[0_1px_8px_rgba(255,255,255,0.9)]">
           Kindly let us know if you can join us — scan the code or tap the button below.
         </p>
 

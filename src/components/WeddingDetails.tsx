@@ -1,4 +1,5 @@
 import { Calendar, Clock } from 'lucide-react';
+import SectionPhotoBackdrop from './SectionPhotoBackdrop';
 import { WEDDING_DETAILS } from '../data/weddingData';
 import { generateGoogleCalendarUrl } from '../utils/calendar';
 
@@ -21,18 +22,49 @@ export default function WeddingDetails() {
   const calendarUrl = generateGoogleCalendarUrl();
 
   return (
-    <section id="details" className="py-20 px-4 bg-section-cream">
-      <div className="max-w-4xl mx-auto text-center">
-        <h2 className="font-script text-5xl md:text-6xl text-primary mb-2">
+    <section id="details" className="relative overflow-hidden py-20 px-4 bg-section-cream">
+      <SectionPhotoBackdrop
+        src="/images/prenup-tree.jpg"
+        variant="radial-cream"
+        objectPosition="object-[50%_42%]"
+        imageOpacityClass="opacity-75"
+      />
+      <div className="relative max-w-4xl mx-auto text-center">
+        <h2 className="font-script text-5xl md:text-6xl text-primary mb-2 drop-shadow-[0_1px_10px_rgba(255,255,255,0.95)]">
           Wedding Details
         </h2>
 
         <div className="my-6 md:my-8 flex justify-center">
-          <img
-            src="/assets/aistudio/image_7893830b.png"
-            alt="Ian & Joradyl wedding monogram — February 6, 2027"
+          <svg
+            viewBox="0 0 1536 1024"
+            role="img"
+            aria-label="Ian & Joradyl wedding monogram — February 6, 2027"
             className="monogram-blend w-full max-w-[340px] sm:max-w-[420px] md:max-w-[460px] h-auto select-none pointer-events-none"
-          />
+          >
+            <defs>
+              <filter
+                id="monogram-sage-blend"
+                colorInterpolationFilters="sRGB"
+                x="0%"
+                y="0%"
+                width="100%"
+                height="100%"
+              >
+                <feComponentTransfer>
+                  <feFuncR type="linear" slope={1.35} intercept={-0.09} />
+                  <feFuncG type="linear" slope={1.79} intercept={-0.09} />
+                  <feFuncB type="linear" slope={2.52} intercept={-0.11} />
+                </feComponentTransfer>
+              </filter>
+            </defs>
+            <image
+              href="/images/monogram.png"
+              width="1536"
+              height="1024"
+              preserveAspectRatio="xMidYMid meet"
+              filter="url(#monogram-sage-blend)"
+            />
+          </svg>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8">

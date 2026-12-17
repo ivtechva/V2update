@@ -54,17 +54,12 @@ export default function Hero() {
       {/* Background Photo & Scrims */}
       <div className="absolute inset-0 overflow-hidden">
         <img
-          src="/images/hero-backdrop.jpg"
-          alt="Ian and Joradyl wedding backdrop"
-          style={{
-            objectPosition: '50% 54%',
-            transform: 'scale(1.2)',
-            transformOrigin: 'center 50%'
-          }}
-          className="w-full h-full object-cover transition-all duration-300 ease-out"
+          src="/images/prenup-trail.jpg"
+          alt="Ian and Joradyl standing along a lush sunlit garden trail"
+          className="w-full h-full object-cover object-[48%_38%] transition-all duration-300 ease-out"
         />
-        <div className="absolute inset-0 bg-black/25 pointer-events-none" />
-        <div className="absolute inset-x-0 bottom-0 h-96 bg-gradient-to-t from-black/80 via-black/40 to-transparent pointer-events-none" />
+        <div className="absolute inset-0 bg-black/20 pointer-events-none" />
+        <div className="absolute inset-x-0 bottom-0 h-96 bg-gradient-to-t from-black/75 via-black/35 to-transparent pointer-events-none" />
 
         <div className="absolute top-10 left-6 md:left-14 pointer-events-none z-10 animate-butterfly-1 opacity-85">
           <HeroButterfly size={32} color="#c4decb" secondaryColor="#6f997b" />

@@ -107,14 +107,14 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .card-garden {
-  background: hsl(var(--warm-white));
+  background: hsl(var(--warm-white) / 0.92);
+  backdrop-filter: blur(8px);
   border: 1px solid hsl(var(--sage-light));
   box-shadow: var(--shadow-card);
 }
 
 .monogram-blend {
   mix-blend-mode: multiply;
-  filter: saturate(0.84) contrast(1.24) brightness(1.26);
   -webkit-mask-image:
     linear-gradient(to right, transparent 0%, black 11%, black 89%, transparent 100%),
     linear-gradient(to bottom, transparent 0%, black 4%, black 95%, transparent 100%);

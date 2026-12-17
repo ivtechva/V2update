@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import BotanicalDivider from './BotanicalDivider';
+import SectionPhotoBackdrop from './SectionPhotoBackdrop';
 import { FAQ_ITEMS } from '../data/weddingData';
 
 export default function FaqSection() {
@@ -11,13 +12,19 @@ export default function FaqSection() {
   };
 
   return (
-    <section id="faq" className="py-20 px-4 bg-section-sage">
-      <div className="max-w-3xl mx-auto">
+    <section id="faq" className="relative overflow-hidden py-20 px-4 bg-[#14231a]">
+      <SectionPhotoBackdrop
+        src="/images/prenup-umbrella-gaze.jpg"
+        variant="forest-dark"
+        objectPosition="object-[50%_20%]"
+        imageOpacityClass="opacity-65"
+      />
+      <div className="relative z-10 max-w-3xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="font-script text-5xl md:text-6xl text-primary mb-4">
+          <h2 className="font-script text-5xl md:text-6xl text-warm-white mb-4 drop-shadow-md">
             Frequently Asked Questions
           </h2>
-          <BotanicalDivider className="w-40 mx-auto opacity-70" />
+          <BotanicalDivider className="w-40 mx-auto opacity-85" invert />
         </div>
 
         <div className="card-garden rounded-2xl p-6 md:p-8">

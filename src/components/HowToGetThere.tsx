@@ -1,5 +1,6 @@
 import { MapPin, Car, Bus, ExternalLink, Clock, AlertCircle } from 'lucide-react';
 import BotanicalDivider from './BotanicalDivider';
+import SectionPhotoBackdrop from './SectionPhotoBackdrop';
 import { VENUES } from '../data/weddingData';
 
 export default function HowToGetThere() {
@@ -38,14 +39,20 @@ export default function HowToGetThere() {
   ];
 
   return (
-    <section id="location" className="py-20 px-4 bg-section-cream">
-      <div className="max-w-4xl mx-auto">
+    <section id="location" className="relative overflow-hidden py-20 px-4 bg-section-cream">
+      <SectionPhotoBackdrop
+        src="/images/prenup-tree.jpg"
+        variant="cream"
+        objectPosition="object-[50%_45%]"
+        imageOpacityClass="opacity-60"
+      />
+      <div className="relative z-10 max-w-4xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="font-script text-5xl md:text-6xl text-primary mb-4">
+          <h2 className="font-script text-5xl md:text-6xl text-primary mb-4 drop-shadow-[0_1px_10px_rgba(255,255,255,0.95)]">
             How to Get There
           </h2>
-          <BotanicalDivider className="w-40 mx-auto mb-4 opacity-70" />
-          <p className="text-muted-foreground font-serif text-lg">
+          <BotanicalDivider className="w-40 mx-auto mb-4 opacity-80" />
+          <p className="text-foreground/85 font-serif text-lg drop-shadow-[0_1px_8px_rgba(255,255,255,0.9)]">
             📍 Event Location Guide
           </p>
         </div>
