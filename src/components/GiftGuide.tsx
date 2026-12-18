@@ -38,6 +38,19 @@ export default function GiftGuide({ onOpenPhoto }: GiftGuideProps) {
               {GIFT_GUIDE.subText}
             </p>
 
+            <div className="mb-8 flex flex-col items-center">
+              <div className="bg-white p-3.5 sm:p-4 rounded-xl inline-block shadow-[var(--shadow-soft)] border border-sage-light/70">
+                <img
+                  src="/images/instapay-qr.png"
+                  alt="InstaPay QR code for wedding monetary gift"
+                  className="w-44 h-44 sm:w-48 sm:h-48 object-contain"
+                />
+              </div>
+              <p className="text-xs sm:text-sm text-primary font-medium mt-3 tracking-wide">
+                Scan via InstaPay (Banks &amp; E-Wallets)
+              </p>
+            </div>
+
             <div className="bg-sage-light/30 rounded-xl p-6 mb-6">
               <p className="text-muted-foreground text-sm italic">
                 {GIFT_GUIDE.quote}
