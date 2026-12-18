@@ -31,7 +31,7 @@ export default function App() {
       <CeremonyReception />
       <AttireGuide />
       <WeddingTimeline onOpenPhoto={setLightboxIndex} />
-      <OurEntourage onOpenPhoto={setLightboxIndex} />
+      <OurEntourage />
       <GiftGuide onOpenPhoto={setLightboxIndex} />
       <HowToGetThere />
       <FaqSection />

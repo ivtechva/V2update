@@ -1,19 +1,13 @@
-import { Expand } from 'lucide-react';
 import BotanicalDivider from './BotanicalDivider';
 import SectionPhotoBackdrop from './SectionPhotoBackdrop';
-import { ENTOURAGE_SECTIONS, PRENUP_GALLERY } from '../data/weddingData';
-
-interface OurEntourageProps {
-  onOpenPhoto?: (index: number) => void;
-}
+import { ENTOURAGE_SECTIONS } from '../data/weddingData';
 
 const PARENT_KEYS = ['Parents of the Groom', 'Parents of the Bride'] as const;
 const SECONDARY_SPONSOR_KEYS = ['Candle Sponsors', 'Cord Sponsors', 'Veil Sponsors'] as const;
 const PARTY_KEYS = ['Groomsmen', 'Bridesmaids'] as const;
 const BEARER_KEYS = ['Flower Girl', 'Ring Bearer', 'Aras / Coin Bearer', 'Bible Bearer'] as const;
 
-export default function OurEntourage({ onOpenPhoto }: OurEntourageProps) {
-  const bannerPhoto = PRENUP_GALLERY[2];
+export default function OurEntourage() {
   const principalSponsors = ENTOURAGE_SECTIONS['Principal Sponsors'] ?? [];
 
   return (
@@ -25,34 +19,6 @@ export default function OurEntourage({ onOpenPhoto }: OurEntourageProps) {
         imageOpacityClass="opacity-65"
       />
       <div className="relative z-10 max-w-6xl mx-auto">
-        {/* Scenic Prenup Opener Banner (Jake & Abi inspired arrangement) */}
-        <div
-          onClick={() => onOpenPhoto?.(2)}
-          role="button"
-          tabIndex={0}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              onOpenPhoto?.(2);
-            }
-          }}
-          className="group relative max-w-4xl mx-auto mb-14 rounded-2xl overflow-hidden shadow-[var(--shadow-elevated)] border border-sage-light cursor-pointer"
-          aria-label={`View photo: ${bannerPhoto.caption}`}
-        >
-          <div className="relative h-56 sm:h-72 md:h-80 w-full overflow-hidden">
-            <img
-              src={bannerPhoto.src}
-              alt={bannerPhoto.alt}
-              className="w-full h-full object-cover object-[50%_52%] transition-transform duration-700 group-hover:scale-105"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#14261c]/45 via-transparent to-transparent" />
-            <div className="absolute bottom-3 right-3 bg-black/50 backdrop-blur-sm text-white/95 text-xs px-3 py-1.5 rounded-full flex items-center gap-1.5 opacity-90 group-hover:opacity-100 transition-opacity">
-              <Expand className="w-3.5 h-3.5" />
-              <span>{bannerPhoto.caption}</span>
-            </div>
-          </div>
-        </div>
-
         <div className="text-center mb-16">
           <h2 className="font-script text-5xl md:text-6xl text-primary mb-4 drop-shadow-[0_1px_10px_rgba(255,255,255,0.95)]">
             Our Entourage
