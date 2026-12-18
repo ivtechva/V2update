@@ -14,10 +14,10 @@ export default function FaqSection() {
   return (
     <section id="faq" className="relative overflow-hidden py-20 px-4 bg-[#14231a]">
       <SectionPhotoBackdrop
-        src="/images/prenup-umbrella-gaze.jpg"
+        src="/images/prenup-sparklers.jpg"
         variant="forest-dark"
-        objectPosition="object-[50%_20%]"
-        imageOpacityClass="opacity-65"
+        objectPosition="object-[50%_45%]"
+        imageOpacityClass="opacity-70"
       />
       <div className="relative z-10 max-w-3xl mx-auto">
         <div className="text-center mb-16">

@@ -269,6 +269,26 @@ export const PRENUP_GALLERY = [
     src: "/images/prenup-meadow.jpg",
     alt: "Ian and Joradyl standing along a sunlit meadow path",
     caption: "Counting Down to Forever"
+  },
+  {
+    src: "/images/prenup-piggyback.jpg",
+    alt: "Ian giving Joradyl a joyful piggyback ride along the sunny trail",
+    caption: "Joyful Trail Moments"
+  },
+  {
+    src: "/images/prenup-walk-bw.jpg",
+    alt: "Ian and Joradyl walking arm-in-arm and laughing in classic black and white",
+    caption: "Always By Your Side"
+  },
+  {
+    src: "/images/prenup-sparklers.jpg",
+    alt: "Ian and Joradyl holding sparklers by the sea at sunset",
+    caption: "Sunset Sparklers"
+  },
+  {
+    src: "/images/prenup-cozy.png",
+    alt: "Ian and Joradyl sitting together in olive-green sweaters in a cozy room",
+    caption: "At Home With You"
   }
 ];
 

@@ -19,10 +19,10 @@ export default function OurEntourage({ onOpenPhoto }: OurEntourageProps) {
   return (
     <section id="entourage" className="relative overflow-hidden py-20 px-4 bg-section-cream">
       <SectionPhotoBackdrop
-        src="/images/prenup-trail.jpg"
+        src="/images/prenup-piggyback.jpg"
         variant="cream"
-        objectPosition="object-[48%_36%]"
-        imageOpacityClass="opacity-60"
+        objectPosition="object-[50%_24%]"
+        imageOpacityClass="opacity-65"
       />
       <div className="relative z-10 max-w-6xl mx-auto">
         {/* Scenic Prenup Opener Banner (Jake & Abi inspired arrangement) */}

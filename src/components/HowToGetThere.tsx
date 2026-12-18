@@ -41,9 +41,9 @@ export default function HowToGetThere() {
   return (
     <section id="location" className="relative overflow-hidden py-20 px-4 bg-section-cream">
       <SectionPhotoBackdrop
-        src="/images/prenup-tree.jpg"
+        src="/images/prenup-meadow.jpg"
         variant="cream"
-        objectPosition="object-[50%_45%]"
+        objectPosition="object-[55%_28%]"
         imageOpacityClass="opacity-60"
       />
       <div className="relative z-10 max-w-4xl mx-auto">

@@ -13,9 +13,9 @@ export default function WeddingTimeline({ onOpenPhoto }: WeddingTimelineProps) {
   return (
     <section id="timeline" className="relative overflow-hidden py-20 px-4 bg-section-sage">
       <SectionPhotoBackdrop
-        src="/images/prenup-tree.jpg"
+        src="/images/prenup-walk-bw.jpg"
         variant="sage"
-        objectPosition="object-[50%_50%]"
+        objectPosition="object-[50%_20%]"
         imageOpacityClass="opacity-65"
       />
       <div className="relative z-10 max-w-5xl mx-auto">

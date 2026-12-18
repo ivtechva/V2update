@@ -7,9 +7,9 @@ export default function RsvpSection() {
   return (
     <section className="relative overflow-hidden py-20 px-4 bg-section-cream" id="rsvp">
       <SectionPhotoBackdrop
-        src="/images/prenup-trail.jpg"
+        src="/images/prenup-cozy.png"
         variant="cream"
-        objectPosition="object-[48%_35%]"
+        objectPosition="object-[50%_25%]"
         imageOpacityClass="opacity-65"
       />
       <div className="relative z-10 max-w-3xl mx-auto text-center">
